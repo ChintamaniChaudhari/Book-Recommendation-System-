@@ -3,8 +3,6 @@
 A content-based recommendation engine built to find your next great read by understanding the *meaning* of books, not just their popularity. This project uses Python, Scikit-learn, and Streamlit to create an intelligent, interactive web app.
 
 ![Book Recommender System](https://github.com/user-attachments/assets/f59c7fd8-8228-485a-851a-2616137cea0a)
-*(Replace the link above with a screenshot of your running application)*
-
 ---
 
 ## 📖 The Core Idea
@@ -91,8 +89,8 @@ This two-step process allows the app to find not just what you *literally* typed
 
 ---
 
-![Sample Output 1](https://github.com/user-attachments/assets/e6e10caa-95ee-4a85-befe-2233a96e262b)
-![Sample Output 2](https://github.com/user-attachments/assets/957b42ec-1d4c-4711-8499-219b644dbd73)
+![Sample Output 1](https://github.com/user-attachments/assets/957b42ec-1d4c-4711-8499-219b644dbd73)
+![Sample Output 2](https://github.com/user-attachments/assets/e6e10caa-95ee-4a85-befe-2233a96e262b)
 
 ## 🛠️ Built With
 
